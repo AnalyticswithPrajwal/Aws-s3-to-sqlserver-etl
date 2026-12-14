@@ -124,8 +124,8 @@ The supplied SQL script defines `customers` and `products`, including `customer_
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/AnalyticswithPrajwal/AWS-S3-to-SQL-Server-ETL-Pipeline.git
-cd AWS-S3-to-SQL-Server-ETL-Pipeline
+git clone https://github.com/AnalyticswithPrajwal/Aws-s3-to-sqlserver-etl.git
+cd Aws-s3-to-sqlserver-etl
 ```
 
 ### 2. Create and activate a virtual environment
